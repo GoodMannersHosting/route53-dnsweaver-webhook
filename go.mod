@@ -9,7 +9,7 @@ go 1.26.5
 require (
 	github.com/aws/aws-sdk-go-v2 v1.49.1
 	github.com/aws/aws-sdk-go-v2/config v1.33.30
-	github.com/aws/aws-sdk-go-v2/service/route53 v1.73.4
+	github.com/aws/aws-sdk-go-v2/service/route53 v1.74.0
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/spf13/pflag v1.1.0
 	github.com/spf13/viper v1.21.0
